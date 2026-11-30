@@ -541,6 +541,7 @@ A growing collection of community-developed servers highlights the diverse ways 
 * [whale-tracker-mcp](https://github.com/kukapay/whale-tracker-mcp) - MCP server to monitor large cryptocurrency transactions (whale movements) across blockchain networks.
 * [WhatsApp MCP Server](https://github.com/lharries/whatsapp-mcp) - MCP server to send, receive, and search messages in personal WhatsApp chats and groups.
 * [Whois MCP](https://github.com/bharathvaj-ganesan/whois-mcp) - MCP server to perform WHOIS lookups for domains, IPs, ASNs, and TLDs. 
+* [Widejoin](https://widejoin.com/docs/connect/) - Hosted MCP server for WordPress with typed tools for pages, 8 page builders, WooCommerce and 4 SEO plugins; every change is recorded and most can be undone in one call. Streamable HTTP at `https://widejoin.com/mcp` with a Bearer token or OAuth, or connect straight to the free WordPress plugin.
 * [Wikidata MCP](https://github.com/zzaebok/mcp-wikidata) - MCP server to query Wikidata, retrieve metadata, and execute SPARQL queries.
 * [WildFly MCP](https://github.com/wildfly-extras/wildfly-mcp) - MCP server to interact with WildFly servers for retrieving metrics, logs, and invoking operations.
 * [Windows CLI](https://github.com/SimonB97/win-cli-mcp-server) - MCP server to run secure shell commands via PowerShell, CMD, or Git Bash on Windows.
