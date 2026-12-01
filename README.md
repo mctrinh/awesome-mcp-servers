@@ -559,6 +559,8 @@ A growing collection of community-developed servers highlights the diverse ways 
 * [Zoom](https://github.com/Prathamesh0901/zoom-mcp-server/tree/main) - MCP server to create, read, update, and delete Zoom meetings via the Zoom API.
 
 
+* [HumanPen MCP](https://github.com/humanpen/humanpen-mcp) - MCP server for academic document rewriting, translation, citation formatting, and condensation via a credit-based cloud service.
+
 ## Frameworks for Servers
 
 
