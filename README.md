@@ -508,6 +508,7 @@ A growing collection of community-developed servers highlights the diverse ways 
 * [Stripe](https://github.com/atharvagupta2003/mcp-stripe) - MCP server to integrate with Stripe for handling payments, customers, and refunds.
 * [ShaderToy](https://github.com/wilsonchenghy/ShaderToy-MCP) - MCP server to interact with the ShaderToy API, enabling LLMs to learn from and create GLSL shaders.
 * [Talk To Figma](https://github.com/sonnylazuardi/cursor-talk-to-figma-mcp) - MCP server to interact with Figma, allowing LLMs to read and modify design files programmatically.
+* [The SEO Agent](https://github.com/jeremy665/theseoagent-mcp) - Hosted OAuth 2.1 MCP server (`https://www.theseoagent.ai/mcp`) and MIT npm CLI for technical SEO audits, live Google Search Console quick wins, real keyword volume, AI visibility checks, and CMS publishing.
 * [TMDB](https://github.com/Laksh-star/mcp-server-tmdb) - MCP server to access The Movie Database (TMDB) API for movie data, search, and recommendations.
 * [Tavily search](https://github.com/RamXX/mcp-tavily) - MCP server to query Tavily's search and news API, with support for site inclusion/exclusion.
 * [Telegram](https://github.com/chigwell/telegram-mcp) - MCP server to send, retrieve, and paginate chat messages on Telegram using Telethon.
