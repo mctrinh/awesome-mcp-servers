@@ -186,7 +186,7 @@ Production-ready MCP implementations maintained by platform providers.
 * [YugabyteDB](https://github.com/yugabyte/yugabytedb-mcp-server) - MCP server to interact with your [YugabyteDB](https://www.yugabyte.com/) database.
 * [Zapier](https://zapier.com/mcp) - A platform to connect your AI agents to 8,000 apps instantly.
 * [ZenML](https://github.com/zenml-io/mcp-zenml) - MCP server to interact with your MLOps and LLMOps pipelines through [ZenML](https://www.zenml.io).
-
+- [SovSales Radar](https://sovereignsalesswarm.de/verbinden/) - Read German public tenders and available evidence for your SovSales Radar profile. (Remote Streamable HTTP: `https://api.sovereignsalesswarm.de/mcp`)
 
 ## Community Servers
 
