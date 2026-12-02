@@ -170,6 +170,7 @@ Production-ready MCP implementations maintained by platform providers.
 * [Thirdweb](https://github.com/thirdweb-dev/ai/tree/main/python/thirdweb-mcp) - A platform to read/write to over 2k blockchains, enabling data querying, contract analysis/deployment, and transaction execution powered by Thirdweb [Thirdweb](https://thirdweb.com/).
 * [Tianji](https://github.com/msgbyte/tianji/tree/master/apps/mcp-server) - MCP server to interact with the Tianji platform, whether self-hosted or cloud-based.
 * [TiDB](https://github.com/pingcap/pytidb) - MCP server to interact with the TiDB database platform.
+* [TILLA](https://github.com/TillaCrypto/tilla) - MCP server for market data on one UTC clock: US stocks and ETFs, coins, coin futures, FX, rates, macro and spot ETF flows, for AI agents (hosted remote server, free key).
 * [Tinybird](https://github.com/tinybirdco/mcp-tinybird) - MCP server to interact with the Tinybird serverless ClickHouse platform.
 * [Tldv](https://gitlab.com/tldv/tldv-mcp-server) - A connector for AI agents to Google Meet, Zoom & Microsoft Teams through [tldv](https://tldv.io)
 * [Tuning Engines](https://github.com/cerebrixos-org/tuning-engines-cli) - Govern model, agent, skill, and MCP workflows with policy controls, approvals, traces, and usage analytics. Install with `npx -y --package tuningengines-cli@latest te mcp serve`.
