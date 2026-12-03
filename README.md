@@ -328,6 +328,7 @@ A growing collection of community-developed servers highlights the diverse ways 
 * [HDW LinkedIn](https://github.com/horizondatawave/hdw-mcp-server) - MCP server for accessing profile data and managing user accounts via [HorizonDataWave.ai](https://horizondatawave.ai/).
 * [Helm Chart CLI](https://github.com/jeff-nasseri/helm-chart-cli-mcp) - MCP server that bridges AI assistants with the Helm package manager for Kubernetes, allowing natural language control over chart installation, repository management, and more.
 * [Heurist Mesh Agent](https://github.com/heurist-network/heurist-mesh-mcp-server) - MCP server for accessing specialized Web3 AI agents on the [Heurist Mesh network](https://github.com/heurist-network/heurist-agent-framework/tree/main/mesh), covering blockchain analysis, smart contract security, and token metrics.
+* [Hinge MCP](https://github.com/f0rr0/hinge-mcp) - Local stdio server for Hinge that lets Claude give profile feedback, draft replies in your own voice, and review conversations.
 * [Holaspirit](https://github.com/syucream/holaspirit-mcp-server) - MCP server for interacting with [Holaspirit](https://www.holaspirit.com/).
 * [Home Assistant](https://github.com/tevonsb/homeassistant-mcp) - MCP server for controlling and monitoring lights, switches, sensors, and other [Home Assistant](https://www.home-assistant.io/) entities.
 * [Home Assistant](https://github.com/voska/hass-mcp) - MCP server for Home Assistant featuring entity management, automation support, domain summaries, and guided conversations, with Docker support.
