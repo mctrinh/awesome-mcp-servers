@@ -107,6 +107,7 @@ Production-ready MCP implementations maintained by platform providers.
 * [JetBrains](https://github.com/JetBrains/mcp-jetbrains) – MCP server to work on your code with JetBrains IDEs.
 * [Kagi Search](https://github.com/kagisearch/kagimcp) - MCP server to search the web using Kagi's search API.
 * [Keboola](https://github.com/keboola/keboola-mcp-server) - A platform to build robust data workflows, integrations, and analytics.
+* [Keiki](https://onkeiki.com/content/imessage-api-for-ai-products) - Hosted MCP server for reading and replying to customer iMessage conversations from an AI agent. [Setup docs](https://onkeiki.com/docs/external-harness.md).
 * [Klavis ReportGen](https://github.com/Klavis-AI/klavis/tree/main/mcp_servers/report_generation) - MCP server to create professional reports from a simple user query.
 * [KWDB](https://github.com/KWDB/kwdb-mcp-server) - MCP server for reading, writing, querying, and modifying data in your KWDB database.
 * [Lara Translate](https://github.com/translated/lara-mcp) - MCP server for Lara Translate API, enabling powerful translation capabilities with support for language detection and context-aware translations.
