@@ -500,6 +500,7 @@ A growing collection of community-developed servers highlights the diverse ways 
 * [Snowflake](https://github.com/isaacwasserman/mcp-snowflake-server) - MCP server to interact with Snowflake databases for secure and controlled data operations.
 * [Solver](https://github.com/szeider/mcp-solver) - MCP server to solve constraint satisfaction and optimization problems. 
 * [SoccerDataAPI](https://github.com/yeonupark/mcp-soccer-data) - MCP server to provide real-time football match data from SoccerDataAPI.
+* [SocialMediaScraper](https://github.com/aistudio12/socialmediascraper-mcp-node) - MIT stdio adapter to search a dated 197-operation catalog, inspect inputs and preview unsent social-data requests. Paid execution is opt-in with a prepaid API key; disabled by default. [Documentation](https://socialmediascraper.org/docs/).
 * [Solana Agent Kit](https://github.com/sendaifun/solana-agent-kit/tree/main/examples/agent-kit-mcp-server) - MCP server to interact with the Solana blockchain using the Solana Agent Kit, supporting 40+ protocol actions.
 * [Spotify](https://github.com/varunneal/spotify-mcp) - MCP server to control and interact with Spotify for music playback and user operations.
 * [Standard Korean Dictionary](https://github.com/privetin/stdict) - MCP server to search entries in the Standard Korean Dictionary via API.
