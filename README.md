@@ -338,6 +338,7 @@ A growing collection of community-developed servers highlights the diverse ways 
 * [hyprmcp](https://github.com/stefanoamorelli/hyprmcp) - MCP server for interacting with `hyprland`, designed to be lightweight and efficient.
 * [iFlytek Workflow](https://github.com/iflytek/ifly-workflow-mcp-server) - MCP server for connecting to iFlytek Workflow, allowing you to run your own agent.
 * [Image Generation](https://github.com/GongRzhe/Image-Generation-MCP-Server) - MCP server providing image generation capabilities using the Replicate Flux model.
+* [IMBA Wallet Agent MCP](https://github.com/IMBAwallet/agent-mcp) - MIT-licensed MCP servers (hosted keyless docs + Ed25519 spend) enabling AI agents to issue USDT-funded virtual Visa/Mastercard cards (Apple Pay/Google Pay), buy travel eSIMs (150+ countries), and purchase ~20,000 gift cards.
 * [InfluxDB](https://github.com/idoru/influxdb-mcp-server) - MCP server for running queries against the InfluxDB OSS API v2.
 * [Inoyu](https://github.com/sergehuber/inoyu-mcp-unomi-server) - MCP server for interacting with Apache Unomi CDP, enabling retrieval and updates of customer profiles.
 * [interactive-mcp](https://github.com/ttommyth/interactive-mcp) - MCP server that enables interactive LLM workflows with local user prompts and chat capabilities in the loop.
