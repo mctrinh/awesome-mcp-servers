@@ -91,7 +91,8 @@ Production-ready MCP implementations maintained by platform providers.
 * [Glean](https://github.com/gleanwork/mcp-server) - A platform for enterprise search and chat using Glean's API.
 * [Gyazo](https://github.com/nota/gyazo-mcp-server) - MCP server to search, fetch, upload, and interact with Gyazo images, including metadata and OCR data.
 * [gotoHuman](https://github.com/gotohuman/gotohuman-mcp-server) - A human-in-the-loop platform that allows AI agents and automations to send approval requests to your [gotoHuman](https://www.gotohuman.com) inbox.
-* [Grafana](https://github.com/grafana/mcp-grafana) - MCP server to search dashboards, investigate incidents, and query data sources in your Grafana instance.
+* [Grafana](https://github.com/grafana/mcp-grafana) - MCP server to search dashboards, investigate incidents, and query data sources in your Grafana
+- **[Mint](https://mcp.mint.gg/)** - Official hosted remote Streamable HTTP MCP server (`https://mcp.mint.gg/mcp`) for generating, inspecting, revising, and downloading static 3D models (GLB) and PBR materials from text or reference images. instance.
 * [Grafbase](https://github.com/grafbase/grafbase/tree/main/crates/mcp) - MCP server that turns your GraphQL API into an efficient MCP interface with schema intelligence in a single command.
 * [Graphlit](https://github.com/graphlit/graphlit-mcp-server) - A platform to ingest content from Slack, Gmail, podcast feeds, and the web into a searchable [Graphlit](https://www.graphlit.com) project.
 * [GreptimeDB](https://github.com/GreptimeTeam/greptimedb-mcp-server) - MCP server providing AI assistants with a secure and structured way to explore and analyze data in [GreptimeDB](https://github.com/GreptimeTeam/greptimedb).
