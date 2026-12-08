@@ -586,6 +586,7 @@ These high-level frameworks simplify the process of building MCP clients.
 
 ## Resources
 
+* [AgentRank](https://agentrank-ai.com) - Weekly index of MCP servers and agent skills that checks commit activity, issue upkeep, and package usage instead of sorting by GitHub stars. Also provides README badges and a /SKILL.md file.
 
 Additional MCP resources.
 
