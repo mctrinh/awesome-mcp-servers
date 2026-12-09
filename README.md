@@ -171,7 +171,7 @@ Production-ready MCP implementations maintained by platform providers.
 * [Tianji](https://github.com/msgbyte/tianji/tree/master/apps/mcp-server) - MCP server to interact with the Tianji platform, whether self-hosted or cloud-based.
 * [TiDB](https://github.com/pingcap/pytidb) - MCP server to interact with the TiDB database platform.
 * [Tinybird](https://github.com/tinybirdco/mcp-tinybird) - MCP server to interact with the Tinybird serverless ClickHouse platform.
-* [Tivrin](https://github.com/Tivrin/tivrin-mcp-server) - Official Streamable HTTP MCP server for [Tivrin](https://tivrin.com/) connecting AI agents to 600,000+ live company career-portal job openings and employer-stated salary benchmarks (`https://tivrin.com/mcp/public`).
+* [Tivrin](https://github.com/Tivrin/tivrin-mcp-server) - Official Streamable HTTP MCP server for [Tivrin](https://tivrin.com/) connecting AI agents to 500,000+ live company career-portal job openings across 28 global markets and employer-stated salary benchmarks (`https://tivrin.com/mcp/public`).
 * [Tldv](https://gitlab.com/tldv/tldv-mcp-server) - A connector for AI agents to Google Meet, Zoom & Microsoft Teams through [tldv](https://tldv.io)
 * [Tuning Engines](https://github.com/cerebrixos-org/tuning-engines-cli) - Govern model, agent, skill, and MCP workflows with policy controls, approvals, traces, and usage analytics. Install with `npx -y --package tuningengines-cli@latest te mcp serve`.
 * [UnifAI](https://github.com/unifai-network/unifai-mcp-server) - A platform to dynamically search and call tools using [UnifAI Network](https://unifai.network)
