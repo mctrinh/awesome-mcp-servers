@@ -488,6 +488,7 @@ A growing collection of community-developed servers highlights the diverse ways 
 * [Salesforce MCP](https://github.com/salesforce-mcp/salesforce-mcp) - MCP server to interact with Salesforce cloud for data and metadata operations. 
 * [Rust MCP Filesystem](https://github.com/rust-mcp-stack/rust-mcp-filesystem) - MCP server for fast, asynchronous filesystem operations built in Rust.
 * [Salesforce MCP](https://github.com/smn2gnt/MCP-Salesforce) - MCP server to interact with Salesforce data and metadata.
+* [Scavenger Security Labs](https://api.leanupjs.org/docs) - Remote Streamable HTTP MCP server (and x402 API) offering 6 deterministic security audit tools: npm/PyPI supply-chain lifecycle hooks, URL SSRF/prompt-injection, EVM/Solana wallet risk, and token/hook contract checks.
 * [Scholarly](https://github.com/adityak74/mcp-scholarly) - MCP server to search for scholarly and academic articles.
 * [scrapling-fetch](https://github.com/cyberchitta/scrapling-fetch-mcp) - MCP server to fetch HTML or Markdown from bot-protected websites using Scrapling.
 * [SearXNG](https://github.com/ihor-sokoliuk/mcp-searxng) - MCP server to perform meta-searches via [SearXNG](https://docs.searxng.org)
