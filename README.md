@@ -110,6 +110,7 @@ Production-ready MCP implementations maintained by platform providers.
 * [Klavis ReportGen](https://github.com/Klavis-AI/klavis/tree/main/mcp_servers/report_generation) - MCP server to create professional reports from a simple user query.
 * [KWDB](https://github.com/KWDB/kwdb-mcp-server) - MCP server for reading, writing, querying, and modifying data in your KWDB database.
 * [Lara Translate](https://github.com/translated/lara-mcp) - MCP server for Lara Translate API, enabling powerful translation capabilities with support for language detection and context-aware translations.
+* [Leadsets](https://github.com/leadsets/leadsets-mcp) - A platform that gives AI agents B2B people and company search, contact and company enrichment, and work-email verification through a hosted remote MCP server at `https://mcp.leadsets.ai` ([Leadsets](https://www.leadsets.ai/)).
 * [Logfire](https://github.com/pydantic/logfire-mcp) - MCP server that provides access to OpenTelemetry traces and metrics through Logfire.
 * [Langfuse Prompt Management](https://github.com/langfuse/mcp-server-langfuse) - An open-source tool for collaborative editing, versioning, evaluating, and releasing prompts.
 * [Linear](https://linear.app/docs/mcp) - MCP server to search, create, and update Linear issues, projects, and comments.
