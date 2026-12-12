@@ -112,6 +112,7 @@ Production-ready MCP implementations maintained by platform providers.
 * [Lara Translate](https://github.com/translated/lara-mcp) - MCP server for Lara Translate API, enabling powerful translation capabilities with support for language detection and context-aware translations.
 * [Logfire](https://github.com/pydantic/logfire-mcp) - MCP server that provides access to OpenTelemetry traces and metrics through Logfire.
 * [Langfuse Prompt Management](https://github.com/langfuse/mcp-server-langfuse) - An open-source tool for collaborative editing, versioning, evaluating, and releasing prompts.
+* [Lead Scorer](https://lead-scorer.com/docs/mcp) - Connects AI assistants to a B2B workspace over OAuth to monitor market conversations, schedule approved LinkedIn posts, qualify prospects, and track sales opportunities through close.
 * [Linear](https://linear.app/docs/mcp) - MCP server to search, create, and update Linear issues, projects, and comments.
 * [Lingo.dev](https://github.com/lingodotdev/lingo.dev/blob/main/mcp.md) - MCP server to make your AI agent speak every language on the planet, using [Lingo.dev](https://lingo.dev)'s Localization Engine.
 * [Litmus.io](https://github.com/litmusautomation/litmus-mcp-server) - An official MCP server for configuring [Litmus](https://litmus.io) Edge for Industrial Data Collection, Edge Analytics & Industrial AI.
