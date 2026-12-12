@@ -118,6 +118,7 @@ Production-ready MCP implementations maintained by platform providers.
 * [Mailgun](https://github.com/mailgun/mailgun-mcp-server) - MCP server to interact with the Mailgun API.
 * [Make](https://github.com/integromat/make-mcp-server) - MCP server to turn your [Make](https://www.make.com/) scenarios into callable tools for AI assistants.
 * [MCP Toolbox for Databases](https://github.com/googleapis/genai-toolbox) - An open source MCP server specializing in easy, fast, and secure tools for databases like AlloyDB, BigQuery, Bigtable, Cloud SQL, Dgraph, MySQL, Neo4j, Postgres, Spanner, and more.
+* [MCPMails](https://github.com/FlicLabs/mcpmails-mcp) - Remote Streamable HTTP MCP server (`https://mcpmails.com/mcp`, 85+ tools) for real physical USPS mail (postcards, First-Class letters, Certified Mail + Electronic Return Receipt, checks, bulk CSV, EDDM street drops) and custom-domain email fleets with Stripe Checkout or HTTP x402 Base USDC.
 * [Meilisearch](https://github.com/meilisearch/meilisearch-mcp) - An API to interact with and query Meilisearch (full-text and semantic search).
 * [Memgraph](https://github.com/memgraph/mcp-memgraph) - A tool to query your data in the [Memgraph](https://memgraph.com/) graph database.
 * [Metoro](https://github.com/metoro-io/metoro-mcp-server) - A service to query and interact with Kubernetes environments monitored by Metoro.
