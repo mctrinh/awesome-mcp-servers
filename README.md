@@ -217,6 +217,7 @@ A growing collection of community-developed servers highlights the diverse ways 
 * [Attestable MCP](https://github.com/co-browser/attestable-mcp-server) - MCP server that runs inside a Trusted Execution Environment (TEE) and supports remote attestation with [RA-TLS](https://gramine.readthedocs.io/en/stable/attestation.html).
 * [AWS](https://github.com/rishikavikondala/mcp-server-aws) - MCP server to manage AWS resources using natural language.
 * [AWS Athena](https://github.com/lishenxydlgzs/aws-athena-mcp) - MCP server for querying AWS Athena using SQL on the Glue Catalog.
+* [awe](https://github.com/awehq/awe-mcp) - Personal assistant MCP — memory, calendar, mail, files, reminders, and browser errands; remote Streamable HTTP + OAuth at `https://mcp.awe.run/mcp`.
 * [AWS Cost Explorer](https://github.com/aarora79/aws-cost-explorer-mcp-server) - MCP server to analyze and optimize AWS (and Amazon Bedrock) spend.
 * [AWS Resources Operations](https://github.com/baryhuang/mcp-server-aws-resources-python) - MCP server for secure querying and modification of AWS resources using Python (via boto3).
 * [AWS S3](https://github.com/aws-samples/sample-mcp-server-s3) - A sample MCP server to flexibly retrieve objects like PDFs from AWS S3.
