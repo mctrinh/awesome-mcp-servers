@@ -3,6 +3,7 @@ A curated list of excellent Model Context Protocol (MCP) servers.
 
 
 ## Reference Servers
+- [awe](https://github.com/awehq/awe-mcp) - Personal assistant MCP — memory, calendar, mail, files, reminders, and browser errands. Remote Streamable HTTP + OAuth: `https://mcp.awe.run/mcp` · docs: https://awe.run/mcp/.
 
 
 These servers aim to demonstrate MCP features and the [TypeScript MCP SDK](https://github.com/modelcontextprotocol/typescript-sdk) and [Python MCP SDK](https://github.com/modelcontextprotocol/python-sdk).
