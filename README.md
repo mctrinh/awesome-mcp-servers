@@ -252,6 +252,7 @@ A growing collection of community-developed servers highlights the diverse ways 
 * [coin_api_mcp](https://github.com/longmans/coin_api_mcp) - MCP server providing access to [CoinMarketCap](https://coinmarketcap.com/) cryptocurrency data.
 * [CoinMarketCap](https://github.com/shinzo-labs/coinmarketcap-mcp) - A complete MCP server implementation of the [CoinMarketCap](https://coinmarketcap.com/) API, offering access to crypto market data and metrics.
 * [Computer-Use - Remote MacOS Use](https://github.com/baryhuang/mcp-remote-macos-use) - An out-of-the-box alternative to OpenAI Operator, providing remote macOS desktop access for autonomous AI agents.
+* [computer-use-mini](https://github.com/joenayer/computer-use-mini) - Single zero-`unsafe` Rust binary (~8 MB idle RAM, 21 tools, <5k schema tokens) giving Gemini, Claude, ChatGPT, Cursor & VS Code full local desktop + signed-in Chrome control over one HTTPS MCP URL (Windows, Linux, macOS).
 * [Contentful-mcp](https://github.com/ivo-toby/contentful-mcp) - MCP server to read, update, delete, and publish content in your [Contentful](https://contentful.com) spaces.
 * [CreateveAI Nexus](https://github.com/spgoodman/createveai-nexus-server) - An open-source bridge between AI agents and enterprise systems, compatible with ComfyUI nodes, Azure Key Vault, and on-premise deployment.
 * [crypto-feargreed-mcp](https://github.com/kukapay/crypto-feargreed-mcp) - MCP server offering real-time and historical Crypto Fear & Greed Index data.
