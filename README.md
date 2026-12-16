@@ -145,6 +145,7 @@ Production-ready MCP implementations maintained by platform providers.
 * [Perplexity](https://github.com/ppl-ai/modelcontextprotocol) - MCP server connecting to Perplexity's Sonar API for real-time web-wide research in conversational AI.
 * [Pinecone](https://github.com/pinecone-io/pinecone-mcp) - A developer MCP server assisting with documentation search and data management within the Pinecone environment.
 * [Pinecone Assistant](https://github.com/pinecone-io/assistant-mcp) - MCP server that retrieves context from your Pinecone Assistant knowledge base.
+* [Postgale](https://github.com/postgale/postgale-mcp) - Remote MCP server and REST API to publish and schedule posts to Instagram, Facebook Pages, Threads, TikTok, LinkedIn, Bluesky, Mastodon, Telegram and Discord, send WhatsApp Business messages, and optionally require human approval.
 * [Prisma](https://www.prisma.io/docs/postgres/mcp-server) - MCP server to create and manage Prisma Postgres databases.
 * [Pulumi](https://github.com/pulumi/mcp-server) - MCP server to deploy and manage cloud infrastructure using [Pulumi](https://pulumi.com).
 * [Pure.md](https://github.com/puremd/puremd-mcp) - MCP server to reliably access web content in markdown format with bot detection avoidance, proxy rotation, and headless JS rendering.
