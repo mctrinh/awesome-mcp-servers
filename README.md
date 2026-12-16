@@ -553,6 +553,7 @@ A growing collection of community-developed servers highlights the diverse ways 
 * [XiYan](https://github.com/XGenerationLab/xiyan_mcp_server) - MCP server to convert natural language into SQL and retrieve database records using XiyanSQL.
 * [XMind](https://github.com/apeyroux/mcp-xmind) - MCP server to read and search XMind files within a directory.
 * [YNAB](https://github.com/ChuckBryan/ynabmcpserver) - MCP server to integrate with YNAB (You Need A Budget) for secure financial data access and analysis.
+* [Vodka GTA](https://github.com/lpm-ai/vodkagta-mcp) - Local read-only MCP server for VODKA GTA 6 PC hardware compatibility checks, GPU guides, stutter troubleshooting, and frame-time analysis ([guide](https://vodkagta.com/tools/mcp-server)).
 * [YouTube](https://github.com/Klavis-AI/klavis/tree/main/mcp_servers/youtube) - MCP server to extract YouTube video metadata with proxy support.
 * [YouTube](https://github.com/ZubeidHendricks/youtube-mcp-server) - MCP server to manage YouTube videos, Shorts, and access channel analytics.
 * [YouTube Video Summarizer](https://github.com/nabid-pf/youtube-video-summarizer-mcp) - MCP server to summarize long YouTube videos into concise overviews.
