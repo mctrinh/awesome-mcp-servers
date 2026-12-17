@@ -86,6 +86,7 @@ Production-ready MCP implementations maintained by platform providers.
 * [ForeverVM](https://github.com/jamsocket/forevervm/tree/main/javascript/mcp-server) - MCP server for ForeverVM, enabling Claude to execute code in a Python REPL.
 * [Github](https://github.com/github/github-mcp-server) - GitHub's official MCP server
 * [GibsonAI](https://github.com/GibsonAI/mcp) - A platform for AI-powered cloud databases to build, migrate, and deploy database instances with AI.
+* [GiftAnalyzer](https://github.com/theguysaccount/giftanalyzer-mcp) - Remote AI gift finder MCP and HTTP x402 server (`https://giftanalyzer.com/mcp`) for [GiftAnalyzer](https://giftanalyzer.com/mcp-server) that analyzes public social profiles and curates real shoppable gifts across eBay, Etsy, Amazon, and Open Library within budget and delivery deadlines (5 free discovery tools + 3 paid AI tools via Base USDC x402 or Stripe passes).
 * [Gitea](https://gitea.com/gitea/gitea-mcp) - Interact with Gitea instances with MCP.
 * [Gitee](https://github.com/oschina/mcp-gitee) - MCP server for Gitee API integration, including repository, issue, and pull request management.
 * [Glean](https://github.com/gleanwork/mcp-server) - A platform for enterprise search and chat using Glean's API.
