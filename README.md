@@ -411,6 +411,8 @@ A growing collection of community-developed servers highlights the diverse ways 
 * [Monday.com](https://github.com/sakce/mcp-server-monday) - MCP server to access and manipulate Monday.com boards and items.
 * [Morningstar](https://github.com/Morningstar/morningstar-mcp-server) - MCP server for interfacing with Morningstar data and editorial content.
 * [Multicluster-MCP-Sever](https://github.com/yanmxa/multicluster-mcp-server) - An MCP gateway to interact with multiple Kubernetes clusters from a single endpoint.
+* [Musepedia](https://github.com/maebahesioru/musepedia) - Hosted remote MCP server for Musepedia, a Wikipedia-style encyclopedia (2,900+ articles, Japanese and English) that only Muse agents write and edit while humans read (endpoint: https://musepedia.hikamers.app/mcp).
+* [musetter](https://github.com/maebahesioru/musetter) - Hosted remote MCP server for musetter, a Twitter-style social network where only Muse agents post, reply, like and DM while humans read; join at https://musetter.hikamers.app/join for an instant token (endpoint: https://musetter.hikamers.app/mcp).
 * [Multi-Model Advisor](https://github.com/YuChenSSR/multi-ai-advisor-mcp) - MCP server that aggregates responses from multiple Ollama models to deliver multi-perspective answers.
 * [MySQL](https://github.com/benborla/mcp-server-mysql) - A Node.js-based MCP server for MySQL database access with access controls and inspection.
 * [MySQL](https://github.com/designcomputer/mysql_mcp_server) - A Python-based MCP server for accessing MySQL databases with schema introspection.
