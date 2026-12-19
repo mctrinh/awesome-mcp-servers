@@ -557,6 +557,7 @@ A growing collection of community-developed servers highlights the diverse ways 
 * [YouTube](https://github.com/ZubeidHendricks/youtube-mcp-server) - MCP server to manage YouTube videos, Shorts, and access channel analytics.
 * [YouTube Video Summarizer](https://github.com/nabid-pf/youtube-video-summarizer-mcp) - MCP server to summarize long YouTube videos into concise overviews.
 * [Zoom](https://github.com/Prathamesh0901/zoom-mcp-server/tree/main) - MCP server to create, read, update, and delete Zoom meetings via the Zoom API.
+* [traxy](https://github.com/traxy-ai/traxy-plugin) - Remote MCP server for [traxy](https://traxy.ai) at `https://api.traxy.ai/api/v1/mcp` (OAuth): find people who match your ideal customer profile and prepare LinkedIn and email outbound, with every message requiring user approval.
 
 
 ## Frameworks for Servers
