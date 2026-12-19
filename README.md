@@ -190,6 +190,7 @@ Production-ready MCP implementations maintained by platform providers.
 
 ## Community Servers
 
+* [SealedIn MCP](https://github.com/sealedin/sealedin.github.io/tree/main/mcp) - MCP discovery of models, prices and documentation for a privacy-focused AI router with no registration, including uncensored models and abliterated routes.
 
 A growing collection of community-developed servers highlights the diverse ways MCP can be applied across different domains. These community servers are not officially tested and should be used at your own risk.
 
