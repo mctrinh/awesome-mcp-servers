@@ -480,6 +480,7 @@ A growing collection of community-developed servers highlights the diverse ways 
 * [Redis](https://github.com/prajwalnayak7/mcp-server-redis) - MCP server to interact with Redis, AWS MemoryDB, and other in-memory key-value stores.
 * [Reed Jobs](https://github.com/kld3v/reed_jobs_mcp) - MCP server to search and retrieve job listings from Reed.co.uk.
 * [Rememberizer AI](https://github.com/skydeckai/mcp-server-rememberizer) - MCP server designed to interact with the Rememberizer data source for enhanced knowledge retrieval.
+* [ReMynd MCP](https://github.com/move37-com/remynd-mcp) - MIT-licensed MCP server connecting Claude Code, Codex, and MCP agents to local screen history captured by ReMynd.
 * [Replicate](https://github.com/deepfates/mcp-replicate) - MCP server to search, run, and manage machine learning models on Replicate, including browsing models, creating predictions, and handling images.
 * [Resend](https://github.com/Klavis-AI/klavis/tree/main/mcp_servers/resend) - MCP server to send emails using Resend services.
 * [Rquest](https://github.com/xxxbrian/mcp-rquest) - MCP server providing realistic browser-like HTTP requests with advanced TLS/JA3/JA4 fingerprinting for anti-bot bypass.
