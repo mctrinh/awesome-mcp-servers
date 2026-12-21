@@ -507,6 +507,7 @@ A growing collection of community-developed servers highlights the diverse ways 
 * [Strava](https://github.com/r-huijts/strava-mcp) - MCP server to connect with the Strava API for activity tracking, profiles, segments, and route data.
 * [Stripe](https://github.com/atharvagupta2003/mcp-stripe) - MCP server to integrate with Stripe for handling payments, customers, and refunds.
 * [ShaderToy](https://github.com/wilsonchenghy/ShaderToy-MCP) - MCP server to interact with the ShaderToy API, enabling LLMs to learn from and create GLSL shaders.
+* [SupaSEO MCP](https://github.com/Learnmore-smart/supaseo-mcp) - Open-source GEO/SEO audit MCP server with 4 free local tools (AI crawler robots.txt, llms.txt, sitemap, Meta/JSON-LD/SSR) and optional SupaSEO Cloud 12-engine AI citation tracking.
 * [Talk To Figma](https://github.com/sonnylazuardi/cursor-talk-to-figma-mcp) - MCP server to interact with Figma, allowing LLMs to read and modify design files programmatically.
 * [TMDB](https://github.com/Laksh-star/mcp-server-tmdb) - MCP server to access The Movie Database (TMDB) API for movie data, search, and recommendations.
 * [Tavily search](https://github.com/RamXX/mcp-tavily) - MCP server to query Tavily's search and news API, with support for site inclusion/exclusion.
