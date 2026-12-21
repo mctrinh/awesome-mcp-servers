@@ -105,6 +105,7 @@ Production-ready MCP implementations maintained by platform providers.
 * [Inkeep](https://github.com/inkeep/mcp-server-python) - A RAG search server over your content powered by [Inkeep](https://inkeep.com).
 * [Integration App](https://github.com/integration-app/mcp-server) - MCP server to interact with any SaaS applications on behalf of your customers.
 * [JetBrains](https://github.com/JetBrains/mcp-jetbrains) – MCP server to work on your code with JetBrains IDEs.
+* [Jobicy](https://github.com/Jobicy/remote-jobs-mcp-server) - MCP server to search and compare remote job listings with salary ranges via the hosted endpoint https://jobicy.com/mcp, no API key required.
 * [Kagi Search](https://github.com/kagisearch/kagimcp) - MCP server to search the web using Kagi's search API.
 * [Keboola](https://github.com/keboola/keboola-mcp-server) - A platform to build robust data workflows, integrations, and analytics.
 * [Klavis ReportGen](https://github.com/Klavis-AI/klavis/tree/main/mcp_servers/report_generation) - MCP server to create professional reports from a simple user query.
