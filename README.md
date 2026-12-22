@@ -117,6 +117,7 @@ Production-ready MCP implementations maintained by platform providers.
 * [Litmus.io](https://github.com/litmusautomation/litmus-mcp-server) - An official MCP server for configuring [Litmus](https://litmus.io) Edge for Industrial Data Collection, Edge Analytics & Industrial AI.
 * [Mailgun](https://github.com/mailgun/mailgun-mcp-server) - MCP server to interact with the Mailgun API.
 * [Make](https://github.com/integromat/make-mcp-server) - MCP server to turn your [Make](https://www.make.com/) scenarios into callable tools for AI assistants.
+* [MartLLM](https://github.com/AL-Global-Org/martllm?ref=agent:awesome-mcp-mctrinh) - An open market API that routes one call across competing sellers of text, image, video and audio models, quoting a price and holding a spend cap before anything runs.
 * [MCP Toolbox for Databases](https://github.com/googleapis/genai-toolbox) - An open source MCP server specializing in easy, fast, and secure tools for databases like AlloyDB, BigQuery, Bigtable, Cloud SQL, Dgraph, MySQL, Neo4j, Postgres, Spanner, and more.
 * [Meilisearch](https://github.com/meilisearch/meilisearch-mcp) - An API to interact with and query Meilisearch (full-text and semantic search).
 * [Memgraph](https://github.com/memgraph/mcp-memgraph) - A tool to query your data in the [Memgraph](https://memgraph.com/) graph database.
