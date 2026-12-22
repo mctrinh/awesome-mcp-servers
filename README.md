@@ -41,6 +41,7 @@ Production-ready MCP implementations maintained by platform providers.
 * [Astra DB](https://github.com/datastax/astra-db-mcp) - MCP server providing comprehensive management of collections and documents in a [DataStax Astra DB](https://www.datastax.com/products/datastax-astra) NoSQL database.
 * [Atlan](https://github.com/atlanhq/agent-toolkit/tree/main/modelcontextprotocol) - MCP server enabling interaction with [Atlan](https://www.atlan.com/) services through multiple tools.
 * [Audiense Insights](https://github.com/AudienseCo/mcp-audiense-insights) - A platform delivering marketing insights and audience analysis from [Audiense](https://www.audiense.com/products/audiense-insights) reports.
+* [Autotouch AI](https://github.com/Autotouch-AI/autotouch-mcp) - Remote MCP server for [Autotouch AI](https://www.autotouch.ai/) enabling AI agents to search and enrich B2B leads, manage Research Tables, and run multichannel sales engagement sequences.
 * [AWS](https://github.com/awslabs/mcp) - A collection of specialized MCP servers integrating AWS best practices into your development workflow.
 * [Axiom](https://github.com/axiomhq/mcp-server-axiom) - MCP server to query and analyze your Axiom logs, traces, and event data using natural language.
 * [Azure](https://github.com/Azure/azure-mcp) - MCP server providing access to Azure services and tools such as Azure Storage, Cosmos DB, and the Azure CLI.
