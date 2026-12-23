@@ -409,6 +409,7 @@ A growing collection of community-developed servers highlights the diverse ways 
 * [MongoDB Lens](https://github.com/furey/mongodb-lens) - A feature-rich MCP server for MongoDB management.
 * [MongoDB & Mongoose](https://github.com/nabid-pf/mongo-mongoose-mcp) - MCP server for MongoDB using Mongoose for schema validation.
 * [Monday.com](https://github.com/sakce/mcp-server-monday) - MCP server to access and manipulate Monday.com boards and items.
+* [Mooncatcher Wire](https://www.mooncatcherwire.com/agents/) - Hosted keyless MCP server delivering live crypto news ranked by market impact, topic pages, daily AI digest, and trading Signals.
 * [Morningstar](https://github.com/Morningstar/morningstar-mcp-server) - MCP server for interfacing with Morningstar data and editorial content.
 * [Multicluster-MCP-Sever](https://github.com/yanmxa/multicluster-mcp-server) - An MCP gateway to interact with multiple Kubernetes clusters from a single endpoint.
 * [Multi-Model Advisor](https://github.com/YuChenSSR/multi-ai-advisor-mcp) - MCP server that aggregates responses from multiple Ollama models to deliver multi-perspective answers.
