@@ -207,6 +207,7 @@ A growing collection of community-developed servers highlights the diverse ways 
 * [Anki](https://github.com/scorzeth/anki-mcp-server) - MCP server to interact with your [Anki](https://apps.ankiweb.net) decks and cards.
 * [Any Chat Completions](https://github.com/pyroprompts/any-chat-completions-mcp) - MCP server to interact with any OpenAI SDK-compatible chat completions API (e.g., OpenAI, Perplexity, Groq, xAI).
 * [Apache Gravitino (incubating)](https://github.com/datastrato/mcp-server-gravitino) - MCP server to explore metadata and perform governance on structured and unstructured data via Gravitino.
+* [Apidly Cloud](https://github.com/apidly-ltd/apidly-mcp) - MCP server to launch and manage GPU servers on Apidly Cloud.
 * [APIWeaver](https://github.com/GongRzhe/APIWeaver) - MCP server that dynamically generates other MCP servers from REST, GraphQL, or other API configs for integration with tools like Claude.
 * [Apple Calendar](https://github.com/Omar-v2/mcp-ical) - MCP server to interact with macOS Calendar using natural language for event creation, modification, scheduling, and more.
 * [Apple Script](https://github.com/peakmojo/applescript-mcp) - MCP server that enables LLMs to run AppleScript and control macOS applications.
