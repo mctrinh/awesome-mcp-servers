@@ -429,6 +429,7 @@ A growing collection of community-developed servers highlights the diverse ways 
 * [Notion](https://github.com/v-3/notion-server) - MCP server for searching, reading, updating, and creating Notion pages via Claude-compatible agents.
 * [ntfy-mcp](https://github.com/teddyzxcv/ntfy-mcp) - MCP server for sending notifications to your phone using `ntfy.sh`.
 * [ntfy-me-mcp](https://github.com/gitmotion/ntfy-me-mcp) - MCP server for sending and retrieving notifications to a self-hosted ntfy server with support for token-based auth and Docker/npx deployment.
+* [NyxSynth MCP](https://github.com/NyxSynth/nyxsynth-mcp) - Zero-dependency Python 3.12 8-tool MCP server (`v0.3.1`) and crash-safe SQLite WAL HTTP 402 (x402) SDK for post-quantum AI agent spend caps, allowlists, 3-state attempt reconciliation, and 1-call kill switches.
 * [oatpp-mcp](https://github.com/oatpp/oatpp-mcp) - C++ MCP integration for [Oat++](https://oatpp.io), enabling you to build MCP servers in C++.
 * [Obsidian Markdown Notes](https://github.com/calclavia/mcp-obsidian) - MCP server to read and search through your Obsidian vault or any directory of Markdown notes.
 * [obsidian-mcp](https://github.com/StevenStavrakis/obsidian-mcp) - MCP server for Obsidian.md to search, read, write, and organize notes.
