@@ -102,6 +102,7 @@ Production-ready MCP implementations maintained by platform providers.
 * [Hyperbrowser](https://github.com/hyperbrowserai/mcp) - A platform empowering AI agents with scalable, effortless browser automation via [Hyperbrowser](https://www.hyperbrowser.ai/).
 * [IBM wxflows](https://github.com/IBM/wxflows/tree/main/examples/mcp/javascript) - A tool platform by IBM to build, test, and deploy tools for any data source.
 * [Inbox Zero](https://github.com/elie222/inbox-zero/tree/main/apps/mcp-server) - An AI personal assistant for managing email via [Inbox Zero](https://www.getinboxzero.com).
+* [Influtics](https://github.com/Influtics/influtics-plugin) - MCP server for influencer marketing analytics across 11 social platforms (TikTok, Instagram, YouTube, Facebook, Threads, Telegram, Pinterest, VK, OK, Dzen, Likee), tracking videos and creators with real-time and historical stats and daily increments.
 * [Inkeep](https://github.com/inkeep/mcp-server-python) - A RAG search server over your content powered by [Inkeep](https://inkeep.com).
 * [Integration App](https://github.com/integration-app/mcp-server) - MCP server to interact with any SaaS applications on behalf of your customers.
 * [JetBrains](https://github.com/JetBrains/mcp-jetbrains) – MCP server to work on your code with JetBrains IDEs.
