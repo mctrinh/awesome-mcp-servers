@@ -77,6 +77,7 @@ Production-ready MCP implementations maintained by platform providers.
 * [EduBase](https://github.com/EduBase/MCP) - A platform to interact with [EduBase](https://www.edubase.net), offering advanced quizzing, exam management, and content organization tools.
 * [Elasticsearch](https://github.com/elastic/mcp-server-elasticsearch) - MCP server to query and analyze your data in [Elasticsearch](https://www.elastic.co/elasticsearch).
 * [eSignatures](https://github.com/esignaturescom/mcp-server-esignatures) - MCP server for managing contracts and templates-draft, review, and send binding agreements.
+* [Eventtia](https://github.com/Eventtia/connect-mcp-server) - Official remote MCP server (`https://connect-mcp.eventtia.com/mcp`, Streamable HTTP, OAuth 2.1) with 51 tools to manage events, attendees, registrations, agendas, check-ins and payments on Eventtia from any AI assistant.
 * [Exa](https://github.com/exa-labs/exa-mcp-server) - A platform to access [Exa](https://exa.ai), a search engine purpose-built for AIs.
 * [Fewsats](https://github.com/Fewsats/fewsats-mcp) - A platform that enables AI agents to purchase anything securely using [Fewsats](https://fewsats.com).
 * [Fibery](https://github.com/Fibery-inc/fibery-mcp-server) - MCP server to perform queries and entity operations in your [Fibery](https://fibery.io) workspace.
@@ -622,3 +623,4 @@ Additional MCP resources.
 * [r/modelcontextprotocol](https://www.reddit.com/r/modelcontextprotocol) - A dedicated subreddit for exploring Model Context Protocol ideas, help, and showcases.
 * [Smithery](https://smithery.ai/) - A searchable registry of MCP servers to help LLM agents find the right tools.
 * [Toolbase](https://gettoolbase.ai) - A desktop app for managing MCP servers and tools with a no-code interface.
+
