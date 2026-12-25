@@ -592,6 +592,7 @@ Additional MCP resources.
 
 * [AiMCP](https://www.aimcp.info) - A discovery platform of MCP clients and servers to help users choose the right tools for their workflow.
 * [Awesome Crypto MCP Servers](https://github.com/badkk/awesome-crypto-mcp-servers) - A curated list of MCP servers with a focus on crypto and blockchain integrations.
+* [Awesome MCP Business](https://github.com/theagentexperiencecompany/awesome-mcp-business) - A curated list of tools and guides for testing, distributing, and monetizing MCP servers.
 * [Awesome MCP Servers](https://github.com/appcypher/awesome-mcp-servers) - A curated list of MCP servers.
 * [Awesome MCP Servers](https://github.com/punkpeye/awesome-mcp-servers) - A curated list of MCP servers.
 * [Awesome MCP Servers](https://github.com/wong2/awesome-mcp-servers) - A curated list of MCP servers.
