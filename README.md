@@ -424,6 +424,7 @@ A growing collection of community-developed servers highlights the diverse ways 
 * [NS Travel Information](https://github.com/r-huijts/ns-mcp-server) - MCP server for accessing real-time Dutch Railways (NS) travel data, including delays and disruptions.
 * [Neo4j](https://github.com/da-okazaki/mcp-neo4j-server) - MCP server for interacting with Neo4j graph databases.
 * [Neovim](https://github.com/bigcodegen/mcp-neovim-server) - MCP server to interact with and control a Neovim session.
+* [NeuLume OCR](https://github.com/neulume/neulume-ocr-mcp) - Local stdio MCP server (`uvx neulume-ocr-mcp`, 11 tools) for hardcoded video subtitle OCR (SRT/WebVTT, timestamp search) and batch image/screenshot OCR (up to 1,000 files to JSONL/XLSX), with a Batch OCR API v1 and 7 Agent Skills. $4.99 one-time purchase for 21,600 images or ~30 hours of video text (1fps), long-term valid, no subscription, free trial without registration.
 * [nomad-mcp](https://github.com/kocierik/mcp-nomad) - MCP server for managing HashiCorp Nomad clusters and workloads.
 * [Notion](https://github.com/suekou/mcp-notion-server) - MCP server for integrating with the Notion API, enabling read/write actions.
 * [Notion](https://github.com/v-3/notion-server) - MCP server for searching, reading, updating, and creating Notion pages via Claude-compatible agents.
