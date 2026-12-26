@@ -36,6 +36,7 @@ Production-ready MCP implementations maintained by platform providers.
 * [Apache IoTDB](https://github.com/apache/iotdb-mcp-server) - MCP server for managing and interacting with the [Apache IoTDB](https://github.com/apache/iotdb) time series database and its tools.
 * [APIMatic MCP](https://github.com/apimatic/apimatic-validator-mcp) - MCP server for validating OpenAPI specifications using APIMatic, processing files and returning validation summaries.
 * [Apollo MCP Server](https://github.com/apollographql/apollo-mcp-server/) - MCP server that connects GraphQL APIs to AI agents for seamless data interaction.
+* [Appcanto](https://github.com/Younkyum/appcanto-mcp) - Remote Streamable HTTP MCP server for [Appcanto](https://appcanto.com/en) exposing 21 tools (12 read-only Finance + 9 Admin, Personal Bearer token) across App Store Connect, Google Play, AdMob, AdSense, and GA4.
 * [Arize Phoenix](https://github.com/Arize-ai/phoenix/tree/main/js/packages/phoenix-mcp) - A toolkit to inspect traces, manage prompts, curate datasets, and run experiments using Arize Phoenix, an AI and LLM observability platform.
 * [Asgardeo](https://github.com/asgardeo/asgardeo-mcp-server) - MCP server to interact with your [Asgardeo](https://wso2.com/asgardeo) organization through LLM tools.
 * [Astra DB](https://github.com/datastax/astra-db-mcp) - MCP server providing comprehensive management of collections and documents in a [DataStax Astra DB](https://www.datastax.com/products/datastax-astra) NoSQL database.
