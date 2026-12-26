@@ -444,6 +444,7 @@ A growing collection of community-developed servers highlights the diverse ways 
 * [OpenAPI Schema](https://github.com/hannesj/mcp-openapi-schema) - MCP server for efficient exploration of large [OpenAPI](https://www.openapis.org/) schemas without bloating LLM context.
 * [OpenCTI](https://github.com/Spathodea-Network/opencti-mcp) - MCP server for the OpenCTI platform to retrieve threat intelligence data including reports, indicators, malware, and threat actors.
 * [OpenDota](https://github.com/asusevski/opendota-mcp-server) - MCP server to access Dota 2 match data, player statistics, and more via OpenDota API.
+* [OpenGrid](https://github.com/aidenrichtwitter-glitch/solana-paper-trading-mcp) - Hosted MCP server for non-custodial Solana grid trading through Jupiter, free Solana paper trading grid bots, and free Solana devnet paper leverage. Remote endpoint: https://mcp.opengrid.us/mcp.
 * [OpenRPC](https://github.com/shanejonas/openrpc-mpc-server) - MCP server for discovering and interacting with JSON-RPC APIs via [OpenRPC](https://open-rpc.org).
 * [OpenWeather](https://github.com/mschneider82/mcp-openweather) - MCP server to query current and forecast weather from OpenWeatherMap API.
 * [Open Strategy Partners Marketing Tools](https://github.com/open-strategy-partners/osp_marketing_tools) - MCP server offering product marketing tools such as content editing, value maps, and positioning.
