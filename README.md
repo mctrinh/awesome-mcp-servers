@@ -193,6 +193,7 @@ Production-ready MCP implementations maintained by platform providers.
 
 A growing collection of community-developed servers highlights the diverse ways MCP can be applied across different domains. These community servers are not officially tested and should be used at your own risk.
 
+* [Fine Goods Gift Catalog](https://github.com/enigma-1111/gift-catalog) - Read-only MCP server for personalized gift guides and picks by recipient, occasion, product type and budget.
 * [A2A](https://github.com/GongRzhe/A2A-MCP-Server) -  MCP server that bridges the MCP with the Agent-to-Agent (A2A) protocol, enabling MCP-compatible AI assistants (like Claude) to seamlessly interact with A2A agents.
 * [Ableton Live](https://github.com/Simon-Kansara/ableton-live-mcp-server) - MCP server to control Ableton Live.
 * [Ableton](https://github.com/ahujasid/ableton-mcp) - An Ableton integration allowing prompt-enabled music creation.
