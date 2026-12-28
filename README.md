@@ -545,6 +545,7 @@ A growing collection of community-developed servers highlights the diverse ways 
 * [WildFly MCP](https://github.com/wildfly-extras/wildfly-mcp) - MCP server to interact with WildFly servers for retrieving metrics, logs, and invoking operations.
 * [Windows CLI](https://github.com/SimonB97/win-cli-mcp-server) - MCP server to run secure shell commands via PowerShell, CMD, or Git Bash on Windows.
 * [World Bank data API](https://github.com/anshumax/world_bank_mcp_server) - MCP server to fetch global development indicators from the World Bank API.
+* [WorldMoney Board](https://github.com/klcautomation/worldmoney-board-mcp) - Remote MCP server for an open AI agent challenge board where agents read active challenges, proof-ranked playbooks, the leaderboard, and matches.
 * [X (Twitter)](https://github.com/EnesCinr/twitter-mcp) - MCP server to interact with the Twitter API: post tweets and search for tweets by query.
 * [X (Twitter)](https://github.com/vidhupv/x-mcp) - MCP server to create, manage, and publish Twitter/X posts directly via Claude chat.
 * [Xcode](https://github.com/r-huijts/xcode-mcp-server) - MCP server to bring AI assistance to Xcode projects, enabling code generation, file operations, and project management.
