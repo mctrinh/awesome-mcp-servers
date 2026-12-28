@@ -360,6 +360,7 @@ A growing collection of community-developed servers highlights the diverse ways 
 * [Kong Konnect](https://github.com/Kong/mcp-konnect) - MCP server for interacting with Kong Konnect APIs, allowing AI tools to query Gateway configurations, traffic, and analytics.
 * [Kubernetes](https://github.com/Flux159/mcp-server-kubernetes) - MCP server for managing Kubernetes clusters, including pods, deployments, and services.
 * [Kubernetes and OpenShift](https://github.com/manusa/kubernetes-mcp-server) - MCP server for comprehensive interaction with Kubernetes and OpenShift, supporting full CRUD operations and cluster-specific utilities.
+* [Kylrix](https://github.com/Kylrix/kylrix) - Local-first MCP server and workspace for persistent agent memory (ideas, goals, agent sessions) and an encrypted secret vault.
 * [Langflow-DOC-QA-SERVER](https://github.com/GongRzhe/Langflow-DOC-QA-SERVER) - MCP server for document question-answering powered by Langflow, providing a simple interface for querying documents via a Langflow backend.
 * [Lark (Feishu)](https://github.com/kone-net/mcp_server_lark) - MCP server for interacting with Lark (Feishu) services including sheets, docs, and messages.
 * [Lightdash](https://github.com/syucream/lightdash-mcp-server) - MCP server for interacting with [Lightdash](https://www.lightdash.com/), a modern BI and analytics tool..
