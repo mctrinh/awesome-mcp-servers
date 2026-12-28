@@ -16,7 +16,7 @@ These servers aim to demonstrate MCP features and the [TypeScript MCP SDK](https
 * [Sequential Thinking](https://github.com/modelcontextprotocol/servers/tree/main/src/sequentialthinking) - MCP server that supports dynamic, reflective problem-solving through structured thought sequences.
 * [Time](https://github.com/modelcontextprotocol/servers/tree/main/src/time) - A utility for time and timezone conversion using MCP.
 
-- **[IPtorch](https://iptorch.com/free-patent-search-connector)** - Free remote MCP server (`https://iptorch.com/mcp/open`, `npx -y iptorch-mcp`) for prior-art search across 7.2M combined US utility grants (1976+) and EP publications (1978+) in mechanical fields.
+- **[IPtorch](https://iptorch.com/free-patent-search-connector)** - Free remote MCP server (`https://iptorch.com/mcp/open`, `npx -y iptorch-mcp`) for prior-art search across 6.2M combined US utility grants (1976+) and EP publications (1978+) in mechanical fields.
 
 ## Production-Ready Servers
 
