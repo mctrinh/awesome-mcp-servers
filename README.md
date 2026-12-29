@@ -295,6 +295,7 @@ A growing collection of community-developed servers highlights the diverse ways 
 * [Excel](https://github.com/haris-musa/excel-mcp-server) - A tool for Excel manipulation including reading/writing data, managing worksheets, applying formatting, and creating charts and pivot tables.
 * [Fantasy PL](https://github.com/rishijatia/fantasy-pl-mcp) - MCP server that gives your coding agent direct access to up-to-date Fantasy Premier League data.
 * [fastn.ai – Unified API MCP Server](https://github.com/fastnai/mcp-fastn) - A remote, dynamic MCP server with a unified API that connects to 1,000+ tools, actions, and workflows, featuring built-in authentication and monitoring.
+* [FbatchEx](https://github.com/rahulgurjar1983/fbx-exchange/tree/main/mcp) - Read the BTC/USDT market and manage limit orders on the FbatchEx pilot with test money only.
 * [Federal Reserve Economic Data (FRED)](https://github.com/stefanoamorelli/fred-mcp-server) - A community-developed MCP server to interact with the Federal Reserve Economic Data.
 * [FDIC BankFind MCP Server - (Unofficial)](https://github.com/clafollett/fdic-bank-find-mcp-server) - MCP server that brings the power of FDIC BankFind APIs straight to your AI tools and workflows. Structured U.S. banking data, delivered with maximum vibes.
 * [Fetch](https://github.com/zcaceres/fetch-mcp) - MCP server that flexibly fetches HTML, JSON, Markdown, or plaintext.
