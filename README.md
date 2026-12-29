@@ -559,6 +559,8 @@ A growing collection of community-developed servers highlights the diverse ways 
 * [Zoom](https://github.com/Prathamesh0901/zoom-mcp-server/tree/main) - MCP server to create, read, update, and delete Zoom meetings via the Zoom API.
 
 
+- [RankInPublic MCP](https://github.com/sonnet35/rankinpublic-agents) - Zero-auth remote Streamable HTTP MCP server (`https://rankinpublic.xyz/api/mcp`) to submit SaaS/AI products to RankInPublic (DR 55) and verify permanent dofollow backlinks.
+
 ## Frameworks for Servers
 
 
