@@ -52,6 +52,7 @@ Production-ready MCP implementations maintained by platform providers.
 * [BrowserStack](https://github.com/browserstack/mcp-server) - A platform to access BrowserStack's [Test Platform](https://www.browserstack.com/test-platform) for debugging, writing and fixing tests, accessibility testing, and more.
 * [Burp Suite](https://github.com/PortSwigger/mcp-server) - MCP server extension enabling AI clients to connect with [Burp Suite](https://portswigger.net) for security testing.
 * [Cartesia](https://github.com/cartesia-ai/cartesia-mcp) - A platform to connect with the [Cartesia](https://cartesia.ai/) voice system for text-to-speech, voice cloning, and more. 
+* [ChargebackDesk](https://github.com/dheerajitbhu/chargebackdesk-plugin) - Respond to Stripe chargebacks and disputes before the deadline: see each dispute, gather evidence from your own records and review the response. It is sent from our website, by your tap or Autopilot.
 * [Chargebee](https://github.com/chargebee/agentkit/tree/main/modelcontextprotocol) - MCP server that connects AI agents to the [Chargebee platform](https://www.chargebee.com).
 * [Chiki StudIO](https://chiki.studio/galimybes/mcp/) - A platform to create configurable MCP servers without code, using instructions, prompts, and tool support.
 * [Chroma](https://github.com/chroma-core/chroma-mcp) - MCP server for embeddings, vector search, document storage, and full-text search in the open-source AI application database.
