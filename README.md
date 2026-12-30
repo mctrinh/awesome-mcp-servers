@@ -167,6 +167,7 @@ Production-ready MCP implementations maintained by platform providers.
 * [Stripe](https://github.com/stripe/agent-toolkit) - MCP server to interact with Stripe API.
 * [Tavily](https://github.com/tavily-ai/tavily-mcp) - A search engine for AI agents (search + extract) powered by Tavily [Tavily](https://tavily.com/)
 * [Terraform](https://github.com/hashicorp/terraform-mcp-server) - An integration tool with the Terraform ecosystem, enabling advanced automation and interaction for Infrastructure as Code (IaC).
+* [thejobsapi/mcp-server](https://github.com/thejobsapi/mcp-server) - Search postings by title and location, complete city names and check country statistics with The [Jobs API](https://thejobsapi.com).
 * [Thirdweb](https://github.com/thirdweb-dev/ai/tree/main/python/thirdweb-mcp) - A platform to read/write to over 2k blockchains, enabling data querying, contract analysis/deployment, and transaction execution powered by Thirdweb [Thirdweb](https://thirdweb.com/).
 * [Tianji](https://github.com/msgbyte/tianji/tree/master/apps/mcp-server) - MCP server to interact with the Tianji platform, whether self-hosted or cloud-based.
 * [TiDB](https://github.com/pingcap/pytidb) - MCP server to interact with the TiDB database platform.
