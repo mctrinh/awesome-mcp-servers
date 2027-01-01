@@ -125,6 +125,7 @@ Production-ready MCP implementations maintained by platform providers.
 * [Microsoft Clarity](https://github.com/microsoft/clarity-mcp-server) - An official MCP server to get behavioral analytics data and insights from [Clarity](https://clarity.microsoft.com).
 * [Microsoft Dataverse](https://go.microsoft.com/fwlink/?linkid=2320176) - A platform to chat over your business data using natural language - discover tables, run queries, retrieve data, insert or update records, and execute custom prompts grounded in business knowledge.
 * [Milvus](https://github.com/zilliztech/mcp-server-milvus) - A tool to search, query, and interact with data in your Milvus vector database.
+* [Mint](https://mcp.mint.gg/) - Official hosted remote Streamable HTTP MCP server (`https://mcp.mint.gg/mcp`) for generating, inspecting, revising, and downloading static 3D models (GLB) and PBR materials from text or reference images.
 * [Momento](https://github.com/momentohq/mcp-momento) - A caching solution that quickly improves performance, reduces costs, and handles load at scale.
 * [MongoDB](https://github.com/mongodb-js/mongodb-mcp-server) - MCP server supporting both MongoDB Community Server and MongoDB Atlas.
 * [MotherDuck](https://github.com/motherduckdb/mcp-server-motherduck) - A tool to query and analyze data with MotherDuck and local DuckDB.
