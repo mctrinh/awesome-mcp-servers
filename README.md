@@ -91,8 +91,7 @@ Production-ready MCP implementations maintained by platform providers.
 * [Glean](https://github.com/gleanwork/mcp-server) - A platform for enterprise search and chat using Glean's API.
 * [Gyazo](https://github.com/nota/gyazo-mcp-server) - MCP server to search, fetch, upload, and interact with Gyazo images, including metadata and OCR data.
 * [gotoHuman](https://github.com/gotohuman/gotohuman-mcp-server) - A human-in-the-loop platform that allows AI agents and automations to send approval requests to your [gotoHuman](https://www.gotohuman.com) inbox.
-* [Grafana](https://github.com/grafana/mcp-grafana) - MCP server to search dashboards, investigate incidents, and query data sources in your Grafana
-- **[Mint](https://mcp.mint.gg/)** - Official hosted remote Streamable HTTP MCP server (`https://mcp.mint.gg/mcp`) for generating, inspecting, revising, and downloading static 3D models (GLB) and PBR materials from text or reference images. instance.
+* [Grafana](https://github.com/grafana/mcp-grafana) - MCP server to search dashboards, investigate incidents, and query data sources in your Grafana instance.
 * [Grafbase](https://github.com/grafbase/grafbase/tree/main/crates/mcp) - MCP server that turns your GraphQL API into an efficient MCP interface with schema intelligence in a single command.
 * [Graphlit](https://github.com/graphlit/graphlit-mcp-server) - A platform to ingest content from Slack, Gmail, podcast feeds, and the web into a searchable [Graphlit](https://www.graphlit.com) project.
 * [GreptimeDB](https://github.com/GreptimeTeam/greptimedb-mcp-server) - MCP server providing AI assistants with a secure and structured way to explore and analyze data in [GreptimeDB](https://github.com/GreptimeTeam/greptimedb).
@@ -126,6 +125,7 @@ Production-ready MCP implementations maintained by platform providers.
 * [Microsoft Clarity](https://github.com/microsoft/clarity-mcp-server) - An official MCP server to get behavioral analytics data and insights from [Clarity](https://clarity.microsoft.com).
 * [Microsoft Dataverse](https://go.microsoft.com/fwlink/?linkid=2320176) - A platform to chat over your business data using natural language - discover tables, run queries, retrieve data, insert or update records, and execute custom prompts grounded in business knowledge.
 * [Milvus](https://github.com/zilliztech/mcp-server-milvus) - A tool to search, query, and interact with data in your Milvus vector database.
+* [Mint](https://mcp.mint.gg/) - Official hosted remote Streamable HTTP MCP server (`https://mcp.mint.gg/mcp`) for generating, inspecting, revising, and downloading static 3D models (GLB) and PBR materials from text or reference images.
 * [Momento](https://github.com/momentohq/mcp-momento) - A caching solution that quickly improves performance, reduces costs, and handles load at scale.
 * [MongoDB](https://github.com/mongodb-js/mongodb-mcp-server) - MCP server supporting both MongoDB Community Server and MongoDB Atlas.
 * [MotherDuck](https://github.com/motherduckdb/mcp-server-motherduck) - A tool to query and analyze data with MotherDuck and local DuckDB.
