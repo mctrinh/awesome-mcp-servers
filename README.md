@@ -463,6 +463,7 @@ A growing collection of community-developed servers highlights the diverse ways 
 * [Productboard](https://github.com/kenjihikmatullah/productboard-mcp) - MCP server to integrate Productboard API into agent workflows via MCP.
 * [Prometheus](https://github.com/pab1it0/prometheus-mcp-server) - MCP server to query and analyze metrics from the Prometheus monitoring system.
 * [PubChem](https://github.com/sssjiang/pubchem_mcp_server) - MCP server to extract drug and chemical information using the PubChem API.
+* [Public Data Desk](https://github.com/Git2TheChoppa/public-data-desk-examples/tree/main/public-data-mcp) - MCP server to search official US federal contracts, grants, awards, and the CMS NPI healthcare provider registry.
 * [Pulumi](https://github.com/dogukanakkaya/pulumi-mcp-server) - MCP server to interact with Pulumi API for creating and listing infrastructure stacks.
 * [Puppeteer vision](https://github.com/djannot/puppeteer-vision-mcp) - MCP server to use Puppeteer for browsing webpages and returning high-quality Markdown with AI handling of cookies, captchas, and interactivity.
 * [Pushover](https://github.com/ashiknesin/pushover-mcp) - MCP server to send instant notifications to devices via [Pushover.net](https://pushover.net/)
